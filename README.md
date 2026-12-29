@@ -54,3 +54,14 @@ Cybersecurity analyst with over four years of experience across Penetration Test
 | [CVE-2026-55480](https://github.com/OpenPrinting/cups/security/advisories/GHSA-jj94-x3qh-ffp9) | OpenPrinting CUPS ≤ 2.4.19 | Symlink TOCTOU in `copy_model()` → arbitrary root file write (`lp` → root) — Medium (5.7) |
 | [CVE-2026-55467](https://github.com/OpenPrinting/cups/security/advisories/GHSA-69qc-prxg-h2c7) | OpenPrinting CUPS ≤ 2.4.19 | Fax option bypasses control-char sanitizer (incomplete fix of CVE-2026-34980) — Low (2.5) |
 
+---
+
+### CTF Results
+
+| CTF | Place | Team |
+|-----|-------|------|
+| CSCTF 2025 (Senior) | 2nd | The Ants |
+| CyberGon CTF 2024 | 2nd | Cyborg |
+| BDO Singapore CTF 2024 | 3rd | SIGSEGV |
+| Group-IB 20th Anniversary CTF | 9th | Individual (Senshu) |
+| CyberGon CTF 2023 | 2nd among local teams | Cyborg |
